@@ -1,6 +1,6 @@
 cask "office-species" do
-  version "0.1.0"
-  sha256 "accb34b9bc9eb7f3090488006a8cbb62bdf2b3133230105fd67810e69104d427"
+  version "0.1.1"
+  sha256 "829d62e95afdd0b63edb86569212af3edf14f4d79be3b8752c1645cb5da544f4"
 
   url "https://github.com/ginstrom/office-species/releases/download/v#{version}/Office-Species-#{version}-mac-universal.dmg"
   name "Office Species"
